@@ -122,14 +122,29 @@ compostos = coconut.groupby(["planta", "inchikey_base"], as_index=False).agg(
     classe_quimica=("classe_quimica", "first"),
 )
 
-# Ativos principais: identificados pelo código do COCONUT
-ids_ativos = set(ativos["identifier"])
-compostos["ativo_principal"] = compostos["coconut_id"].fillna("").apply(
-    lambda ids: any(i in ids_ativos for i in ids.split("|"))
-)
+# Ativos principais: o par planta + código do COCONUT, e não só o código. A mesma
+# molécula pode ser ativo principal de uma planta e composto secundário de outra
+# (a apigenina é marcador da camomila e aparece na babosa).
+ativos["planta"] = ativos["Nome popular"].apply(planta_padrao)
+ids_ativos = set(zip(ativos["planta"], ativos["identifier"]))
+compostos["ativo_principal"] = [
+    any((planta, i) in ids_ativos for i in str(ids).split("|"))
+    for planta, ids in zip(compostos["planta"], compostos["coconut_id"].fillna(""))
+]
+
+# Qual marcador de plantas_ativos.csv encontrou o composto (filtrar_ativos.py).
+# Serve para separar marcador de monografia de constituinte da literatura.
+com_marcador = ativos.dropna(subset=["marcador"]).drop_duplicates(["planta", "identifier"])
+marcador_por_id = dict(zip(zip(com_marcador["planta"], com_marcador["identifier"]),
+                           com_marcador["marcador"]))
+compostos["marcador"] = [
+    juntar_valores(pd.Series([m for i in str(ids).split("|")
+                              for m in marcador_por_id.get((planta, i), "").split("|") if m]))
+    for planta, ids in zip(compostos["planta"], compostos["coconut_id"].fillna(""))
+]
 
 colunas = [
-    "planta", "inchikey", "inchikey_base", "nome", "ativo_principal",
+    "planta", "inchikey", "inchikey_base", "nome", "ativo_principal", "marcador",
     "coconut_id", "smiles", "formula", "classe_quimica",
 ]
 compostos = compostos[colunas].sort_values(

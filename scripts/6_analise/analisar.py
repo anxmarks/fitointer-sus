@@ -16,6 +16,8 @@ from pathlib import Path
 #           resultados/6_analise/origem_evidencia_total.csv
 #           resultados/6_analise/lacunas.csv
 #           resultados/6_analise/risco_somado_genetica.csv
+#           resultados/6_analise/sensibilidade_marcadores.csv
+#           resultados/6_analise/sensibilidade_por_planta.csv
 #           resultados/6_analise/numeros_do_estudo.csv
 # ------------------------------------------------------------
 
@@ -27,6 +29,7 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 
 ARQUIVO_BANCO = BASE_DIR / "resultados" / "fitointer.db"
 ARQUIVO_RENAME = BASE_DIR / "dados" / "manuais" / "rename_principios_ativos.csv"
+ARQUIVO_MARCADORES = BASE_DIR / "dados" / "manuais" / "validacao_marcadores.csv"
 
 PASTA_SAIDA = BASE_DIR / "resultados" / "6_analise"
 PASTA_SAIDA.mkdir(parents=True, exist_ok=True)
@@ -57,7 +60,20 @@ substratos = pd.read_sql("SELECT * FROM farmacos_enzimas WHERE papel = 'substrat
 rename = pd.read_csv(ARQUIVO_RENAME, encoding="utf-8-sig", dtype=str)
 
 inter["ativo_principal"] = inter["ativo_principal"].astype(bool)
+
+# Marcador de monografia ou constituinte da literatura (validacao_marcadores.csv).
+# A análise principal usa os dois; a de sensibilidade, só os de monografia.
+marcadores = pd.read_csv(ARQUIVO_MARCADORES, encoding="utf-8-sig")
+oficiais = {(r.planta, r.marcador) for r in marcadores.itertuples() if r.status == "oficial"}
+
+
+def de_monografia(planta, marcador):
+    return any((planta, m) in oficiais for m in str(marcador).split("|"))
+
+
+inter["marcador_oficial"] = [de_monografia(p, m) for p, m in zip(inter["planta"], inter["marcador"])]
 principais = inter[inter["ativo_principal"]]
+so_oficiais = principais[principais["marcador_oficial"]]
 
 
 ORDEM_NIVEL = {"alta": 3, "media": 2, "baixa": 1}
@@ -210,6 +226,31 @@ risco_genetica = (
 # 9. NÚMEROS DO ESTUDO
 # ==========================================
 
+sensibilidade = pd.DataFrame([
+    {
+        "recorte": rotulo,
+        "plantas_com_par": df["planta"].nunique(),
+        "farmacos": df["farmaco"].nunique(),
+        "compostos": df["composto"].nunique(),
+        "pares": len(melhor_nivel(df)),
+        **melhor_nivel(df)["nivel_evidencia"].value_counts()
+        .reindex(["alta", "media", "baixa"], fill_value=0).add_prefix("pares_").to_dict(),
+    }
+    for rotulo, df in [("marcadores de monografia e literatura", principais),
+                       ("só marcadores de monografia", so_oficiais)]
+])
+
+sensibilidade_plantas = (
+    melhor_nivel(principais).groupby("planta")["nivel_evidencia"].value_counts().unstack(fill_value=0)
+    .reindex(columns=["alta", "media", "baixa"], fill_value=0).add_suffix("_todos")
+    .join(melhor_nivel(so_oficiais).groupby("planta")["nivel_evidencia"].value_counts().unstack(fill_value=0)
+          .reindex(columns=["alta", "media", "baixa"], fill_value=0).add_suffix("_monografia"))
+    .fillna(0).astype(int)
+    .join(principais[principais["marcador_oficial"]].groupby("planta")["marcador"]
+          .agg(lambda s: "; ".join(sorted(set(s)))).rename("marcadores_de_monografia"))
+    .sort_values("alta_todos", ascending=False).reset_index()
+)
+
 numeros = pd.DataFrame([
     ("Plantas estudadas", compostos["planta"].nunique()),
     ("Compostos das plantas (COCONUT)", len(compostos)),
@@ -234,6 +275,8 @@ for nome, df in [("ranking_plantas", ranking_plantas), ("ranking_farmacos", rank
                  ("resumo_enzimas", resumo_enzimas), ("origem_evidencia", origem_evidencia),
                  ("origem_evidencia_total", origem_total),
                  ("lacunas", lacunas), ("risco_somado_genetica", risco_genetica),
+                 ("sensibilidade_marcadores", sensibilidade),
+                 ("sensibilidade_por_planta", sensibilidade_plantas),
                  ("numeros_do_estudo", numeros)]:
     df.to_csv(PASTA_SAIDA / f"{nome}.csv", index=False, encoding="utf-8-sig")
 
@@ -250,6 +293,10 @@ print("\nEnzimas:")
 print(resumo_enzimas.to_string(index=False))
 print("\nOrigem da evidência (registros ativos):")
 print(origem_evidencia.to_string(index=False))
+print("\nSensibilidade ao critério de marcador:")
+print(sensibilidade.to_string(index=False))
+print(sensibilidade_plantas[["planta", "alta_todos", "alta_monografia",
+                             "marcadores_de_monografia"]].to_string(index=False))
 print("\nLacunas:")
 print(lacunas[["planta", "ativos_principais", "sem_dados", "sem_dados_pct", "farmacos_afetados"]].to_string(index=False))
 print("\nArquivos salvos em:", PASTA_SAIDA)

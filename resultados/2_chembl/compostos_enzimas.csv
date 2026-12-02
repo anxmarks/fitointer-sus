@@ -1,13 +1,6 @@
 ﻿planta,nome,inchikey,ativo_principal,enzima,efeito,evidencia,forca,melhor_pX,ativos,inativos,registros,correspondencia,fontes
 Alho,DIALLYL DISULFIDE,PFRGXCVKLLPLIP-UHFFFAOYSA-N,True,CYP3A4,ativacao,inativo,,,0,1,1,exata,ChEMBL
 Alho,DIALLYL DISULFIDE,PFRGXCVKLLPLIP-UHFFFAOYSA-N,True,CYP3A4,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP1A2,inibicao,ativo,forte,6.6,3,0,3,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2C19,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2C9,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2D6,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP3A4,ativacao,inativo,,,0,2,2,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP3A4,inibicao,ativo,fraca,4.8,1,0,3,exata,ChEMBL
-Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,P-gp,inibicao,inativo,,,0,1,1,exata,ChEMBL
 Alho,"(3~{R},8~{R},10~{R},14~{R})-17-(1-hydroxy-1,5-dimethyl-hex-4-enyl)-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1~{H}-cyclopenta[a]phenanthrene-3,12-diol",PYXFVCFISTUSOO-QRVZQXMZSA-N,False,P-gp,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
 Alho,1758-80-1,OGNSCSPNOLGXSM-VKHMYHEASA-N,False,CYP1A2,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
 Alho,1758-80-1,OGNSCSPNOLGXSM-VKHMYHEASA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
@@ -214,6 +207,13 @@ Alho,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP2D6,inibicao,inativo,,
 Alho,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP3A4,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Alho,linoleic acid,OYHQOLUKZRVURQ-IXWMQOLASA-N,False,CYP3A4,ativacao,inativo,,,0,1,1,esqueleto,ChEMBL
 Alho,linoleic acid,OYHQOLUKZRVURQ-IXWMQOLASA-N,False,CYP3A4,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP1A2,inibicao,ativo,forte,6.6,3,0,3,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP3A4,ativacao,inativo,,,0,2,2,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,fraca,4.8,1,0,3,exata,ChEMBL
+Alho,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,P-gp,inibicao,inativo,,,0,1,1,exata,ChEMBL
 Alho,myricetin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,False,CYP1A2,inibicao,ativo,moderada,5.7,2,0,2,exata,ChEMBL
 Alho,myricetin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,False,CYP2C19,inibicao,ativo,moderada,5.0,1,0,5,exata,ChEMBL
 Alho,myricetin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,False,CYP2C9,inibicao,ativo,moderada,5.0,5,0,5,exata,ChEMBL
@@ -251,14 +251,6 @@ Alho,quercetin,REFJWTPEDVJJIY-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,moderada,
 Alho,quercetin,REFJWTPEDVJJIY-UHFFFAOYSA-N,False,P-gp,inibicao,ativo,,,3,1,5,exata,ChEMBL
 Alho,quercetin,REFJWTPEDVJJIY-UHFFFAOYSA-N,False,P-gp,ligacao,ativo,moderada,5.15,1,0,1,exata,ChEMBL
 Alho,quercetin,REFJWTPEDVJJIY-UHFFFAOYSA-N,False,P-gp,substrato,ativo,,,1,0,1,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP1A2,inibicao,ativo,forte,7.2,4,0,4,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2C19,inibicao,ativo,moderada,5.1,2,0,4,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2C9,inibicao,inativo,,,0,1,4,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2D6,inibicao,indeterminado,,,0,0,4,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP3A4,inibicao,ativo,moderada,5.9,5,0,5,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,P-gp,inibicao,inativo,,,0,1,2,exata,ChEMBL
-Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,P-gp,ligacao,ativo,moderada,5.0,1,0,1,exata,ChEMBL
 Babosa,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP1A2,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
 Babosa,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
 Babosa,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
@@ -374,6 +366,14 @@ Babosa,alpha-L-Rhamnose,SHZGCJCMOBCMKK-HGVZOGFYSA-N,False,CYP2C19,inibicao,inati
 Babosa,alpha-L-Rhamnose,SHZGCJCMOBCMKK-HGVZOGFYSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
 Babosa,alpha-L-Rhamnose,SHZGCJCMOBCMKK-HGVZOGFYSA-N,False,CYP2D6,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
 Babosa,alpha-L-Rhamnose,SHZGCJCMOBCMKK-HGVZOGFYSA-N,False,CYP3A4,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP1A2,inibicao,ativo,forte,7.2,4,0,4,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2C19,inibicao,ativo,moderada,5.1,2,0,4,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2C9,inibicao,inativo,,,0,1,4,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterminado,,,0,0,4,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,moderada,5.9,5,0,5,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,P-gp,inibicao,inativo,,,0,1,2,exata,ChEMBL
+Babosa,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,P-gp,ligacao,ativo,moderada,5.0,1,0,1,exata,ChEMBL
 Babosa,azelaic acid,BDJRBEYXGGNYIS-UHFFFAOYSA-N,False,CYP1A2,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
 Babosa,azelaic acid,BDJRBEYXGGNYIS-UHFFFAOYSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
 Babosa,azelaic acid,BDJRBEYXGGNYIS-UHFFFAOYSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
@@ -838,13 +838,6 @@ Gengibre,8-Gingerol,BCIWKKMTBRYQJU-INIZCTEOSA-N,True,CYP2C9,inibicao,ativo,moder
 Gengibre,8-Gingerol,BCIWKKMTBRYQJU-INIZCTEOSA-N,True,CYP2D6,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Gengibre,8-Gingerol,BCIWKKMTBRYQJU-INIZCTEOSA-N,True,CYP3A4,inibicao,ativo,moderada,5.09,2,2,4,exata,ChEMBL
 Gengibre,8-Gingerol,BCIWKKMTBRYQJU-INIZCTEOSA-N,True,P-gp,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP1A2,inibicao,inativo,,,0,1,1,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP2C19,inibicao,ativo,moderada,5.6,1,0,1,esqueleto,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP2C9,inibicao,ativo,moderada,5.37,1,0,1,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP2D6,inibicao,inativo,,,0,1,1,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,CYP3A4,inibicao,ativo,fraca,4.9,1,1,4,exata,ChEMBL
-Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,True,P-gp,inibicao,ativo,forte,6.0,4,1,6,exata,ChEMBL
 Gengibre,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP1A2,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
 Gengibre,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
 Gengibre,(+)-Epicatechin,PFTAWBLQPZVEMU-ZFWWWQNUSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
@@ -1092,6 +1085,13 @@ Gengibre,choline,OEYIOHPDSNJKLS-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterminado
 Gengibre,choline,OEYIOHPDSNJKLS-UHFFFAOYSA-N,False,CYP3A4,inibicao,indeterminado,,,0,0,1,exata,ChEMBL
 Gengibre,citropten,NXJCRELRQHZBQA-UHFFFAOYSA-N,False,CYP3A4,ativacao,inativo,,,0,1,1,exata,ChEMBL
 Gengibre,citropten,NXJCRELRQHZBQA-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,fraca,4.5,1,0,1,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP1A2,inibicao,inativo,,,0,1,1,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP2C19,inibicao,ativo,moderada,5.6,1,0,1,esqueleto,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP2C9,inibicao,ativo,moderada,5.37,1,0,1,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP2D6,inibicao,inativo,,,0,1,1,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,CYP3A4,inibicao,ativo,fraca,4.9,1,1,4,exata,ChEMBL
+Gengibre,curcumin,VFLDPWHFBUODDF-FCXRPNKRSA-N,False,P-gp,inibicao,ativo,forte,6.0,4,1,6,exata,ChEMBL
 Gengibre,ethinyl estradiol,BFPYWIDHMRZLRN-SLHNCBLASA-N,False,CYP1A2,inibicao,inativo,,,0,3,4,exata,ChEMBL
 Gengibre,ethinyl estradiol,BFPYWIDHMRZLRN-SLHNCBLASA-N,False,CYP2C19,inibicao,inativo,,,0,3,4,exata,ChEMBL
 Gengibre,ethinyl estradiol,BFPYWIDHMRZLRN-SLHNCBLASA-N,False,CYP2C9,inibicao,inativo,,,0,3,4,exata,ChEMBL
@@ -1180,21 +1180,6 @@ Guaraná,paraxanthine,QUNWUDVFRNGTCO-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterm
 Guaraná,paraxanthine,QUNWUDVFRNGTCO-UHFFFAOYSA-N,False,CYP3A4,ativacao,indeterminado,,,0,0,1,exata,ChEMBL
 Guaraná,paraxanthine,QUNWUDVFRNGTCO-UHFFFAOYSA-N,False,CYP3A4,inibicao,inativo,,,0,1,2,exata,ChEMBL
 Hortelã-pimenta,Menthol,NOOLISFMXDJSKH-UTLUCORTSA-N,True,CYP3A4,inibicao,inativo,,,0,1,1,literatura,literatura
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP1A2,inibicao,ativo,forte,7.2,4,0,4,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2C19,inibicao,ativo,moderada,5.1,2,0,4,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2C9,inibicao,inativo,,,0,1,4,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP2D6,inibicao,indeterminado,,,0,0,4,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,CYP3A4,inibicao,ativo,moderada,5.9,5,0,5,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,P-gp,inibicao,inativo,,,0,1,2,exata,ChEMBL
-Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,True,P-gp,ligacao,ativo,moderada,5.0,1,0,1,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP1A2,inibicao,ativo,forte,6.6,3,0,3,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2C19,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2C9,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP2D6,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP3A4,ativacao,inativo,,,0,2,2,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,CYP3A4,inibicao,ativo,fraca,4.8,1,0,3,exata,ChEMBL
-Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,True,P-gp,inibicao,inativo,,,0,1,1,exata,ChEMBL
 Hortelã-pimenta,(+)-Menthofuran,YGWKXXYGDYYFJU-SSDOTTSWSA-N,False,CYP1A2,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
 Hortelã-pimenta,(+)-Menthofuran,YGWKXXYGDYYFJU-SSDOTTSWSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
 Hortelã-pimenta,(+)-Menthofuran,YGWKXXYGDYYFJU-SSDOTTSWSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,1,esqueleto,ChEMBL
@@ -1327,6 +1312,14 @@ Hortelã-pimenta,adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,False,CYP2C9,inibicao,ind
 Hortelã-pimenta,adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,False,CYP2D6,inibicao,inativo,,,0,1,3,esqueleto,ChEMBL
 Hortelã-pimenta,adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,False,CYP3A4,ativacao,inativo,,,0,1,1,esqueleto,ChEMBL
 Hortelã-pimenta,adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,False,CYP3A4,inibicao,indeterminado,,,0,0,3,esqueleto,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP1A2,inibicao,ativo,forte,7.2,4,0,4,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2C19,inibicao,ativo,moderada,5.1,2,0,4,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2C9,inibicao,inativo,,,0,1,4,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterminado,,,0,0,4,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP3A4,ativacao,inativo,,,0,3,3,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,moderada,5.9,5,0,5,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,P-gp,inibicao,inativo,,,0,1,2,exata,ChEMBL
+Hortelã-pimenta,apigenin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,False,P-gp,ligacao,ativo,moderada,5.0,1,0,1,exata,ChEMBL
 Hortelã-pimenta,benzoic acid,WPYMKLBDIGXBTP-UHFFFAOYSA-N,False,CYP1A2,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Hortelã-pimenta,benzoic acid,WPYMKLBDIGXBTP-UHFFFAOYSA-N,False,CYP2C19,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Hortelã-pimenta,benzoic acid,WPYMKLBDIGXBTP-UHFFFAOYSA-N,False,CYP2C9,inibicao,inativo,,,0,2,2,exata,ChEMBL
@@ -1363,6 +1356,13 @@ Hortelã-pimenta,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP2C19,inibi
 Hortelã-pimenta,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP2C9,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Hortelã-pimenta,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP2D6,inibicao,inativo,,,0,2,2,exata,ChEMBL
 Hortelã-pimenta,l-ascorbic acid,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,False,CYP3A4,inibicao,inativo,,,0,2,2,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP1A2,inibicao,ativo,forte,6.6,3,0,3,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2C19,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2C9,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP2D6,inibicao,indeterminado,,,0,0,2,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP3A4,ativacao,inativo,,,0,2,2,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,CYP3A4,inibicao,ativo,fraca,4.8,1,0,3,exata,ChEMBL
+Hortelã-pimenta,luteolin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,False,P-gp,inibicao,inativo,,,0,1,1,exata,ChEMBL
 Hortelã-pimenta,nerol,GLZPCOQZEFWAFX-YFHOEESVSA-N,False,CYP1A2,inibicao,inativo,,,0,2,3,esqueleto,ChEMBL
 Hortelã-pimenta,nerol,GLZPCOQZEFWAFX-YFHOEESVSA-N,False,CYP2C19,inibicao,inativo,,,0,2,3,esqueleto,ChEMBL
 Hortelã-pimenta,nerol,GLZPCOQZEFWAFX-YFHOEESVSA-N,False,CYP2C9,inibicao,inativo,,,0,2,3,esqueleto,ChEMBL

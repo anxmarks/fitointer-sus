@@ -1,17 +1,4 @@
 ﻿planta,farmaco,nomes_rename,nivel_evidencia,mecanismos,enzimas,compostos,ativos_principais,principais_compostos
-Babosa,budesonide,budesonida; fumarato de formoterol + budesonida,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,darunavir,darunavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,dasatinib,dasatinibe,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,everolimus,everolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,isavuconazole,sulfato de isavuconazônio,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,maraviroc,maraviroque,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,midazolam,midazolam,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,quetiapine,hemifumarato de quetiapina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,sildenafil,citrato de sildenafila,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,simvastatin,sinvastatina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,sirolimus,sirolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,tacrolimus,tacrolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,tipranavir,tipranavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Boldo-brasileiro,budesonide,budesonida; fumarato de formoterol + budesonida,alta,indução da CYP3A4 -> redução da exposição ao fármaco; inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,1,forskolin,forskolin
 Boldo-brasileiro,darunavir,darunavir,alta,indução da CYP3A4 -> redução da exposição ao fármaco; inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,1,forskolin,forskolin
 Boldo-brasileiro,dasatinib,dasatinibe,alta,indução da CYP3A4 -> redução da exposição ao fármaco; inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,1,forskolin,forskolin
@@ -38,32 +25,19 @@ Camomila,simvastatin,sinvastatina,alta,inibição da CYP3A4 -> aumento da exposi
 Camomila,sirolimus,sirolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,apigenin; luteolin,apigenin; quercetin; (R)-naringenin; luteolin; UNII-1IA46M0D13
 Camomila,tacrolimus,tacrolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,apigenin; luteolin,apigenin; quercetin; (R)-naringenin; luteolin; UNII-1IA46M0D13
 Camomila,tipranavir,tipranavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,apigenin; luteolin,apigenin; quercetin; (R)-naringenin; luteolin; UNII-1IA46M0D13
-Gengibre,budesonide,budesonida; fumarato de formoterol + budesonida,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,darunavir,darunavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,dasatinib,dasatinibe,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,everolimus,everolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,isavuconazole,sulfato de isavuconazônio,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,maraviroc,maraviroque,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,midazolam,midazolam,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,quetiapine,hemifumarato de quetiapina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,sildenafil,citrato de sildenafila,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,simvastatin,sinvastatina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,sirolimus,sirolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,tacrolimus,tacrolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,tipranavir,tipranavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Hortelã-pimenta,budesonide,budesonida; fumarato de formoterol + budesonida,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,darunavir,darunavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,dasatinib,dasatinibe,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,everolimus,everolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,isavuconazole,sulfato de isavuconazônio,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,maraviroc,maraviroque,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,midazolam,midazolam,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,quetiapine,hemifumarato de quetiapina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,sildenafil,citrato de sildenafila,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,simvastatin,sinvastatina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,sirolimus,sirolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,tacrolimus,tacrolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,tipranavir,tipranavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
+Gengibre,budesonide,budesonida; fumarato de formoterol + budesonida,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,darunavir,darunavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,dasatinib,dasatinibe,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,everolimus,everolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,isavuconazole,sulfato de isavuconazônio,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,maraviroc,maraviroque,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,midazolam,midazolam,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,quetiapine,hemifumarato de quetiapina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,sildenafil,citrato de sildenafila,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,simvastatin,sinvastatina,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,sirolimus,sirolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,tacrolimus,tacrolimo,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,tipranavir,tipranavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
 Maracujá,budesonide,budesonida; fumarato de formoterol + budesonida,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,3,Isovitexin,Isovitexin; Harman; HARMINE
 Maracujá,darunavir,darunavir,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,3,Isovitexin,Isovitexin; Harman; HARMINE
 Maracujá,dasatinib,dasatinibe,alta,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,3,Isovitexin,Isovitexin; Harman; HARMINE
@@ -107,9 +81,6 @@ Alho,metoprolol,succinato de metoprolol; tartarato de metoprolol,media,inibiçã
 Alho,nortriptyline,cloridrato de nortriptilina,media,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,2,,protopine; kaempferol
 Alho,propafenone,cloridrato de propafenona,media,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,2,,protopine; kaempferol
 Alho,propranolol,cloridrato de propranolol,media,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,2,,protopine; kaempferol
-Babosa,atorvastatin,atorvastatina cálcica,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,brigatinib,brigatinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
-Babosa,larotrectinib,larotrectinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,apigenin,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Babosa,phenytoin,fenitoína,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,6,,DEZFNHCVIZBHBI-KHPPLWFESA-N; Galangin; emodin; kaempferol; quercetin
 Babosa,warfarin,varfarina sódica,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,6,,DEZFNHCVIZBHBI-KHPPLWFESA-N; Galangin; emodin; kaempferol; quercetin
 Boldo-brasileiro,atorvastatin,atorvastatina cálcica,media,indução da CYP3A4 -> redução da exposição ao fármaco; inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,1,forskolin,forskolin
@@ -126,18 +97,15 @@ Cúrcuma,oseltamivir,fosfato de oseltamivir,media,inibição da P-gp -> aumento 
 Cúrcuma,phenytoin,fenitoína,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,4,curcumin,curcumin; quercetin; myricetin; Caryophylene oxide
 Cúrcuma,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,curcumin; demethoxycurcumin,curcumin; demethoxycurcumin; 33069-62-4; quercetin
 Cúrcuma,warfarin,varfarina sódica,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,4,curcumin,curcumin; quercetin; myricetin; Caryophylene oxide
-Gengibre,atorvastatin,atorvastatina cálcica,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,brigatinib,brigatinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,digoxin,digoxina,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,curcumin,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
-Gengibre,larotrectinib,larotrectinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol; curcumin,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
-Gengibre,oseltamivir,fosfato de oseltamivir,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,curcumin,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
-Gengibre,phenytoin,fenitoína,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,12,curcumin; 8-Gingerol; 10-Gingerol,Dehydroglaucine; curcumin; 8-Gingerol; 10-Gingerol; OQWKEEOHDMUXEO-BQYQJAHWSA-N
-Gengibre,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,curcumin,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
-Gengibre,warfarin,varfarina sódica,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,12,curcumin; 8-Gingerol; 10-Gingerol,Dehydroglaucine; curcumin; 8-Gingerol; 10-Gingerol; OQWKEEOHDMUXEO-BQYQJAHWSA-N
-Hortelã-pimenta,atorvastatin,atorvastatina cálcica,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
-Hortelã-pimenta,brigatinib,brigatinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
+Gengibre,atorvastatin,atorvastatina cálcica,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,brigatinib,brigatinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,digoxin,digoxina,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
+Gengibre,larotrectinib,larotrectinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,17,8-Gingerol; 10-Gingerol,8-Gingerol; Quercetin pentamethyl ether; SOVNCTNQAWWYAQ-OQLLNIDSSA-N; Dehydroglaucine; Harman
+Gengibre,oseltamivir,fosfato de oseltamivir,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
+Gengibre,phenytoin,fenitoína,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,12,8-Gingerol; 10-Gingerol,Dehydroglaucine; 8-Gingerol; 10-Gingerol; OQWKEEOHDMUXEO-BQYQJAHWSA-N; Farnesiferol A
+Gengibre,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,"curcumin; 4',5,7-Trimethoxyflavone; (R)-naringenin; morin"
+Gengibre,warfarin,varfarina sódica,media,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,12,8-Gingerol; 10-Gingerol,Dehydroglaucine; 8-Gingerol; 10-Gingerol; OQWKEEOHDMUXEO-BQYQJAHWSA-N; Farnesiferol A
 Hortelã-pimenta,digoxin,digoxina,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,1,,(-)-Epigallocatechin gallate
-Hortelã-pimenta,larotrectinib,larotrectinibe,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,apigenin; luteolin,apigenin; acacetin; luteolin; UNII-1IA46M0D13; ethinyl estradiol
 Hortelã-pimenta,oseltamivir,fosfato de oseltamivir,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,1,,(-)-Epigallocatechin gallate
 Hortelã-pimenta,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,1,,(-)-Epigallocatechin gallate
 Maracujá,atorvastatin,atorvastatina cálcica,media,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,3,Isovitexin,Isovitexin; Harman; HARMINE
@@ -156,34 +124,50 @@ Unha-de-gato,digoxin,digoxina,media,inibição da P-gp -> aumento da exposição
 Unha-de-gato,larotrectinib,larotrectinibe,media,indução da CYP3A4 -> redução da exposição ao fármaco; inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,2,Uncarine F,Uncarine F; (-)-Epigallocatechin gallate
 Unha-de-gato,oseltamivir,fosfato de oseltamivir,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,1,,(-)-Epigallocatechin gallate
 Unha-de-gato,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,media,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,1,,(-)-Epigallocatechin gallate
-Alho,atorvastatin,atorvastatina cálcica,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,brigatinib,brigatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,budesonide,budesonida; fumarato de formoterol + budesonida,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,darunavir,darunavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,dasatinib,dasatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
+Alho,atorvastatin,atorvastatina cálcica,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,brigatinib,brigatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,budesonide,budesonida; fumarato de formoterol + budesonida,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,darunavir,darunavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,dasatinib,dasatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
 Alho,digoxin,digoxina,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,3,,DIALLYL SULFIDE; genistein; quercetin
-Alho,everolimus,everolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,isavuconazole,sulfato de isavuconazônio,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,larotrectinib,larotrectinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,maraviroc,maraviroque,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,midazolam,midazolam,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
+Alho,everolimus,everolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,isavuconazole,sulfato de isavuconazônio,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,larotrectinib,larotrectinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,maraviroc,maraviroque,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,midazolam,midazolam,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
 Alho,oseltamivir,fosfato de oseltamivir,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,3,,DIALLYL SULFIDE; genistein; quercetin
 Alho,phenytoin,fenitoína,baixa,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,3,,kaempferol; quercetin; myricetin
-Alho,quetiapine,hemifumarato de quetiapina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,sildenafil,citrato de sildenafila,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,simvastatin,sinvastatina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,sirolimus,sirolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
-Alho,tacrolimus,tacrolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
+Alho,quetiapine,hemifumarato de quetiapina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,sildenafil,citrato de sildenafila,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,simvastatin,sinvastatina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,sirolimus,sirolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
+Alho,tacrolimus,tacrolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
 Alho,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,3,,DIALLYL SULFIDE; genistein; quercetin
-Alho,tipranavir,tipranavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,luteolin,quercetin; genistein; luteolin; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol
+Alho,tipranavir,tipranavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,7,,quercetin; genistein; DTOSIQBPPRVQHS-PDBXOOCHSA-N; kaempferol; luteolin
 Alho,warfarin,varfarina sódica,baixa,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,3,,kaempferol; quercetin; myricetin
+Babosa,atorvastatin,atorvastatina cálcica,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,brigatinib,brigatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,budesonide,budesonida; fumarato de formoterol + budesonida,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,darunavir,darunavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,dasatinib,dasatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Babosa,digoxin,digoxina,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,cholesterol; Galangin; hydrocortisone; quercetin
+Babosa,everolimus,everolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,isavuconazole,sulfato de isavuconazônio,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,larotrectinib,larotrectinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,maraviroc,maraviroque,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Babosa,metoprolol,succinato de metoprolol; tartarato de metoprolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,3,,kaempferol; emodin; Galangin
+Babosa,midazolam,midazolam,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Babosa,nortriptyline,cloridrato de nortriptilina,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,3,,kaempferol; emodin; Galangin
 Babosa,oseltamivir,fosfato de oseltamivir,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,cholesterol; Galangin; hydrocortisone; quercetin
 Babosa,propafenone,cloridrato de propafenona,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,3,,kaempferol; emodin; Galangin
 Babosa,propranolol,cloridrato de propranolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,3,,kaempferol; emodin; Galangin
+Babosa,quetiapine,hemifumarato de quetiapina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,sildenafil,citrato de sildenafila,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,simvastatin,sinvastatina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,sirolimus,sirolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
+Babosa,tacrolimus,tacrolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Babosa,tenofovir,fumarato de tenofovir desoproxila; fumarato de tenofovir desoproxila + entricitabina; fumarato de tenofovir desoproxila + lamivudina; fumarato de tenofovir desoproxila + lamivudina + efavirenz,baixa,inibição da P-gp -> aumento da exposição ao fármaco,P-gp,4,,cholesterol; Galangin; hydrocortisone; quercetin
+Babosa,tipranavir,tipranavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,8,,apigenin; quercetin; DEZFNHCVIZBHBI-KHPPLWFESA-N; emodin; DTOSIQBPPRVQHS-PDBXOOCHSA-N
 Camomila,metoprolol,succinato de metoprolol; tartarato de metoprolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,Hyperoside
 Camomila,nortriptyline,cloridrato de nortriptilina,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,Hyperoside
 Camomila,phenytoin,fenitoína,baixa,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,2,,quercetin; Caryophyllene oxide
@@ -214,11 +198,27 @@ Gengibre,metoprolol,succinato de metoprolol; tartarato de metoprolol,baixa,inibi
 Gengibre,nortriptyline,cloridrato de nortriptilina,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,4,,Dehydroglaucine; Isokaempferide; Harman; kaempferol
 Gengibre,propafenone,cloridrato de propafenona,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,4,,Dehydroglaucine; Isokaempferide; Harman; kaempferol
 Gengibre,propranolol,cloridrato de propranolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,4,,Dehydroglaucine; Isokaempferide; Harman; kaempferol
+Hortelã-pimenta,atorvastatin,atorvastatina cálcica,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,brigatinib,brigatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,budesonide,budesonida; fumarato de formoterol + budesonida,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,darunavir,darunavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,dasatinib,dasatinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,everolimus,everolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,isavuconazole,sulfato de isavuconazônio,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,larotrectinib,larotrectinibe,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,maraviroc,maraviroque,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
 Hortelã-pimenta,metoprolol,succinato de metoprolol; tartarato de metoprolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,acacetin
+Hortelã-pimenta,midazolam,midazolam,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
 Hortelã-pimenta,nortriptyline,cloridrato de nortriptilina,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,acacetin
 Hortelã-pimenta,phenytoin,fenitoína,baixa,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,1,,Caryophyllene oxide
 Hortelã-pimenta,propafenone,cloridrato de propafenona,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,acacetin
 Hortelã-pimenta,propranolol,cloridrato de propranolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,1,,acacetin
+Hortelã-pimenta,quetiapine,hemifumarato de quetiapina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,sildenafil,citrato de sildenafila,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,simvastatin,sinvastatina,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,sirolimus,sirolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,tacrolimus,tacrolimo,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
+Hortelã-pimenta,tipranavir,tipranavir,baixa,inibição da CYP3A4 -> aumento da exposição ao fármaco,CYP3A4,6,,apigenin; acacetin; UNII-1IA46M0D13; luteolin; ethinyl estradiol
 Hortelã-pimenta,warfarin,varfarina sódica,baixa,inibição da CYP2C9 -> aumento da exposição ao fármaco,CYP2C9,1,,Caryophyllene oxide
 Maracujá,metoprolol,succinato de metoprolol; tartarato de metoprolol,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,2,,harmaline; Harman
 Maracujá,nortriptyline,cloridrato de nortriptilina,baixa,inibição da CYP2D6 -> aumento da exposição ao fármaco,CYP2D6,2,,harmaline; Harman

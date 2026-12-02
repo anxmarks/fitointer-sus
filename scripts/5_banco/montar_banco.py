@@ -52,6 +52,7 @@ CREATE TABLE compostos (
     inchikey        TEXT NOT NULL,
     inchikey_base   TEXT,
     ativo_principal INTEGER NOT NULL,
+    marcador        TEXT,
     coconut_id      TEXT,
     smiles          TEXT,
     formula         TEXT,
@@ -131,7 +132,7 @@ CREATE INDEX idx_interacoes_farmaco ON interacoes(farmaco);
 
 -- Atalho para consultas: interações com o nome da planta e do composto
 CREATE VIEW vw_interacoes AS
-SELECT c.planta, c.nome AS composto, c.ativo_principal, i.enzima, i.efeito,
+SELECT c.planta, c.nome AS composto, c.ativo_principal, c.marcador, i.enzima, i.efeito,
        i.forca_efeito, i.melhor_pX, i.farmaco, f.nomes_rename, i.sensibilidade_farmaco,
        i.mecanismo, i.nivel_evidencia, i.referencias
 FROM interacoes i
